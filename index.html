@@ -78,6 +78,9 @@
                 tags, or roll names. They leave your device only when you share them yourself.</li>
             <li><strong>Photo analysis happens on your device.</strong> The App finds faces, objects and scenes
                 in your photos to frame and caption the films it makes. It never identifies who anyone is.</li>
+            <li><strong>Photo locations, if you allow them.</strong> Like most cameras, the App can save where
+                each photo is taken, once you allow location. To name the place, it sends the photo's coordinates
+                (never the photo) to Google's place lookup. You can turn this off in Settings &rarr; Privacy.</li>
             <li><strong>Some technical data goes to Google.</strong> The App sends crash reports, fetches its
                 feature settings, and uses Google tools that report their own diagnostics. None of this
                 includes your photos. In Settings &rarr; Privacy you can turn crash reports off, and usage
@@ -100,6 +103,9 @@
                 photos on the device.</li>
             <li><strong>Photo analysis results</strong> &mdash; Where the App found faces, objects, and scenes
                 in each photo, kept with the roll so it doesn't have to look again.</li>
+            <li><strong>Photo locations</strong> &mdash; If you allow location, where each photo was taken: its
+                coordinates and the name of the place. As cameras do, the coordinates are also written into the
+                photo file, so a copy you save to your gallery or share carries them.</li>
             <li><strong>Settings &amp; preferences</strong> &mdash; Your theme, storage options, and feature
                 choices.</li>
         </ul>
@@ -171,6 +177,14 @@
             The App never collects your device's advertising ID.
         </p>
 
+        <h3>Place names (Android's place lookup)</h3>
+        <p>
+            If photo locations are on, the App asks Android's place lookup, which Google provides, for the name of
+            the place at a photo's coordinates, in the App's language. Only the coordinates are sent, never the
+            photo, and the App keeps the answer with the photo on your device. Turning off <strong>Save photo
+            locations</strong> in Settings &rarr; Privacy stops it.
+        </p>
+
         <h3>Purchases (Google Play Billing)</h3>
         <p>
             The App offers optional purchases ("Pro" and "Pro Plus") through Google Play. Google Play handles
@@ -208,6 +222,9 @@
         <h2>7. Permissions</h2>
         <ul>
             <li><strong>Camera</strong> &mdash; to take photos. The camera feed is processed on the device.</li>
+            <li><strong>Location</strong> &mdash; to save where each photo is taken, only while the camera is
+                open and never in the background. Android lets you choose precise or approximate location, and you
+                can turn it off in Settings &rarr; Privacy.</li>
             <li><strong>Photos &amp; videos</strong> &mdash; to save your photos and films to your gallery, and to
                 open photos there that the App saved or that you pick.</li>
             <li><strong>Notifications</strong> &mdash; to tell you when developing is done or a film is ready.</li>
@@ -217,8 +234,8 @@
             <li><strong>Google Play Billing</strong> &mdash; for purchases.</li>
         </ul>
         <p>
-            The App does not request your location, microphone, or contacts. You can revoke permissions at any
-            time in your device's Settings.
+            The App does not request your microphone or contacts. You can revoke permissions at any time in your
+            device's Settings.
         </p>
 
         <h2>8. How We Use Information</h2>
